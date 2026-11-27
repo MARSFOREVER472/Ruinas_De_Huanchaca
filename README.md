@@ -12,4 +12,4 @@
 
 ### **_El Polo Identitario de Antofagasta:_**
 
-- En el Parque Cultural Ruinas de Huanchaca convergen la historia, cultura, arte y conocimiento relacionados con el Norte Grande y sus distintas expresiones.
+- **_En el Parque Cultural Ruinas de Huanchaca convergen la historia, cultura, arte y conocimiento relacionados con el Norte Grande y sus distintas expresiones._**
