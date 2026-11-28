@@ -8,7 +8,7 @@
 
 - **_Fue declarado el día 7 de enero de 1974 como Monumento Histórico Nacional, según el Decreto Supremo nº 9 del Consejo de Monumentos Nacionales de Chile._**
 
-## **_Acerca del parque..._**
+## **_Acerca del Parque..._**
 
 ### **_El polo identitario de Antofagasta:_**
 
