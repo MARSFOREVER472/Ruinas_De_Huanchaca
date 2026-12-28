@@ -1,6 +1,6 @@
 # **_RuinasDeHuanchaca_**
 
-## **_Acerca de nuestro Patrimonio Histórico Cultural instaurado en la Región de Antofagasta..._**
+## **_Acerca de nuestro Patrimonio Histórico Cultural instaurado en nuestra Región de Antofagasta..._**
 
 ### **_Descripción:_**
 
